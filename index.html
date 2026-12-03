@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Wilker Barbosa · Dezembro e Janeiro</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap">
+<style>
+/* Calendário vertical por dia; cada post = arte à esquerda, legenda e aprovação à direita (empilha no celular). Paleta Wilker: preto, osso e dourado. */
+:root{
+  --azul:#D9A441; --azul-esc:#0A0A0A; --azul-noite:#161616; --limao:#D9A441; --limao-esc:#8a6a2c;
+  --fundo:#F3EFE7; --papel:#ffffff; --tinta:#0A0A0A; --texto:#2b2a27; --suave:#6d685f; --linha:#e3ddd1;
+  --ok:#3d5a1f; --okbg:#e9f1dc; --aj:#a1421f; --ajbg:#f8e5dc;
+  --serif:"Instrument Serif",Georgia,serif; --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --disp:"Anton",Impact,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--tinta);font-family:var(--sans);font-size:15px;line-height:1.55}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--azul-esc)}
+.wrap{max-width:1060px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header.topo{background:radial-gradient(90% 120% at 85% 0%,#2a2214 0%,#121212 45%,#0A0A0A 100%);color:#EFEAE0;position:relative;overflow:hidden}
+header.topo::after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:linear-gradient(90deg,#D9A441,#8a6a2c 50%,#D9A441)}
+header.topo .wrap{padding-block:30px 54px;display:grid;gap:14px;position:relative;z-index:1}
+.marca{font:400 22px var(--disp);letter-spacing:.32em;color:#EFEAE0}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--limao)}
+h1{font:400 clamp(36px,6.4vw,64px)/1.02 var(--disp);text-transform:uppercase;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h1 em{font:italic 400 1em var(--serif);color:var(--limao);letter-spacing:0;text-transform:none}
+.intro{max-width:64ch;color:#cfc8ba;margin:0}
+.semana{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px;margin-top:6px}
+.sd{display:grid;gap:4px;align-content:start;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.07);border-radius:12px;padding:12px 14px;color:#cfc8ba;font-size:13.5px;min-width:0}
+.sd b{font:400 20px var(--disp);color:#fff;letter-spacing:.02em}
+.sd-d{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--limao)}
+.resumo{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--linha)}
+.resumo .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding-block:10px}
+.cont{display:flex;flex-wrap:wrap;gap:6px 14px;font-variant-numeric:tabular-nums;font-size:14px;color:var(--texto)}
+.cont b{font-weight:700;color:var(--azul-esc)}
+.filtros{display:flex;flex-wrap:wrap;gap:6px;margin-left:auto}
+.chip{border:1px solid var(--linha);background:#fff;color:var(--texto);border-radius:999px;padding:5px 12px;font:600 13px var(--sans);cursor:pointer}
+.chip[aria-pressed="true"]{background:#0A0A0A;color:#D9A441;border-color:#0A0A0A}
+.btn{border:1px solid #0A0A0A;background:#0A0A0A;color:#fff;border-radius:999px;padding:8px 16px;font:600 14px var(--sans);cursor:pointer}
+.btn.sec{background:transparent;color:#0A0A0A}
+.nome{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px;font:600 14px var(--sans);color:#fff}
+.nome input{font:400 15px var(--sans);padding:9px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.1);color:#fff;min-width:0;width:280px;max-width:100%}
+.nome input::placeholder{color:#9b9384}
+.btn:focus-visible,.chip:focus-visible,.op:focus-visible,textarea:focus-visible,input:focus-visible{outline:2px solid var(--limao);outline-offset:2px}
+main .wrap{padding-block:26px 80px;display:grid;gap:34px}
+/* prévia do feed */
+.feed{background:var(--papel);border:1px solid var(--linha);border-radius:16px;padding:18px;display:grid;gap:12px}
+.feed h2,.dia>h2{font:400 26px var(--disp);margin:0;color:#0A0A0A;letter-spacing:.01em}
+.feed p{margin:0;color:var(--suave);font-size:14px;max-width:70ch}
+.grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;max-width:480px;width:100%;margin:4px auto 0;border-radius:6px;overflow:hidden}
+.grade a,.grade span{position:relative;aspect-ratio:3/4;background:#dbe8f0;display:block;overflow:hidden}
+.grade img{width:100%;height:100%;object-fit:cover;display:block}
+.grade span{display:grid;place-items:center;text-align:center;font:600 12px var(--sans);color:#fff;background:#161616;padding:8px}
+.grade small{position:absolute;left:5px;bottom:5px;background:rgba(10,10,10,.78);color:#fff;font:600 10.5px var(--sans);padding:1px 6px;border-radius:999px}
+.legcor{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;font-size:13px;color:var(--texto)}
+.legcor i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:5px}
+.dia{display:grid;gap:14px}
+.dia>h2{padding-bottom:8px;border-bottom:3px solid #D9A441;text-transform:uppercase}
+.post{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:22px;background:var(--papel);border:1px solid var(--linha);border-radius:16px;padding:18px;box-shadow:0 1px 2px rgba(13,43,62,.04)}
+.post.st-aprovado{border-color:#b7d27a;box-shadow:0 0 0 1px #b7d27a}
+.post.st-ajustar{border-color:#e6b59c;box-shadow:0 0 0 1px #e6b59c}
+@media (max-width:720px){.post{grid-template-columns:minmax(0,1fr)}.arte{max-width:360px;width:100%;margin:0 auto}}
+.arte{position:relative}
+.trilho{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;border-radius:10px;scrollbar-width:thin}
+.slide{flex:0 0 100%;scroll-snap-align:start;background:var(--azul-noite);border-radius:10px;overflow:hidden;aspect-ratio:4/5}
+.reel .slide{aspect-ratio:9/16}
+.notes .slide{aspect-ratio:4/5}
+.slide video,.slide img{width:100%;height:100%;object-fit:cover;display:block}
+.pontos{display:flex;gap:5px;justify-content:center;margin-top:8px}
+.pontos i{width:6px;height:6px;border-radius:50%;background:var(--linha)}
+.pontos i.on{background:#0A0A0A}
+.nlam{position:absolute;top:8px;right:8px;background:rgba(10,10,10,.75);color:#fff;font-size:12px;padding:2px 8px;border-radius:999px}
+.info{display:grid;gap:10px;min-width:0;align-content:start}
+.meta{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--suave)}
+.tag{border-radius:999px;padding:2px 10px;background:#0A0A0A;color:#D9A441}
+.tag.Stories{background:#fff;color:var(--azul);border:1px solid var(--azul)}
+.cor{display:inline-flex;align-items:center;gap:5px}
+.cor i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.post h3{font:400 26px/1.1 var(--disp);text-transform:uppercase;letter-spacing:.01em;margin:0;color:var(--tinta)}
+.copy{white-space:pre-wrap;margin:0;color:var(--texto)}
+.hash{color:#8a6a2c;font-size:13.5px;margin:0;overflow-wrap:anywhere}
+.obs{font-size:13px;background:#fbf3e2;border-left:3px solid #D9A441;padding:7px 11px;margin:0;color:#5c4416;border-radius:0 8px 8px 0}
+.acoes{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.copiar{font-size:13px;padding:6px 12px}
+.aprov{display:grid;gap:8px;border-top:1px dashed var(--linha);padding-top:12px}
+.aprov .lin{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.op{border:1px solid var(--linha);background:#f6fafc;border-radius:999px;padding:8px 16px;font:600 14px var(--sans);cursor:pointer;color:var(--texto)}
+.op.ok[aria-pressed="true"]{background:var(--okbg);border-color:var(--limao-esc);color:var(--ok)}
+.op.aj[aria-pressed="true"]{background:var(--ajbg);border-color:var(--aj);color:var(--aj)}
+textarea{width:100%;min-height:68px;border:1px solid var(--linha);border-radius:10px;padding:9px 11px;font:14px/1.45 var(--sans);background:#fff;color:var(--tinta);resize:vertical}
+.salvo{font-size:12px;color:var(--suave)}
+.rodape{background:#0A0A0A;color:#cfc8ba}
+.rodape .wrap{padding-block:30px;display:grid;gap:12px}
+.rodape h2{font:700 22px var(--sans);color:#fff;margin:0}
+#txtResp{background:#161616;color:#EFEAE0;border-color:#3a3428;min-height:130px}
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--azul-noite);color:#fff;padding:8px 16px;border-radius:999px;font-size:14px;z-index:20}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="topo"><div class="wrap">
+  <div class="marca">WILKER BARBOSA</div>
+  <div class="eyebrow">Instagram pessoal · aprovação de conteúdo</div>
+  <h1>Dezembro e janeiro, <em>post a post</em></h1>
+  <p class="intro">Aqui está tudo o que vai ao ar de 07/12 a 31/01, um post por dia: a arte pronta (vídeo ou imagens), a data e o horário, a legenda e as hashtags. Em cada post, toque em <b>Aprovado</b> ou em <b>Ajustar</b> e escreva o que mudar. Fica salvo aqui no link e a NEXA vê na hora.</p>
+  <label class="nome">Seu nome <input id="nomeCliente" type="text" autocomplete="name" placeholder="Para sabermos quem aprovou"></label>
+  <div class="semana" aria-label="A semana do perfil">
+    <div class="sd"><span class="sd-d">seg · qua · sex · dom</span><b>Reels às 18h30</b><span>Sua voz sobre imagens reais: impacto, gestão e bastidores.</span></div>
+    <div class="sd"><span class="sd-d">terça · sábado</span><b>Carrossel ao meio-dia</b><span>Carrossel infinito com conteúdo de gestão pra salvar e compartilhar.</span></div>
+    <div class="sd"><span class="sd-d">quinta</span><b>Notes às 7h30</b><span>Frase de impacto no formato do bloco de notas.</span></div>
+  </div>
+</div></header>
+
+<div class="resumo"><div class="wrap">
+  <div class="cont" id="cont" aria-live="polite"></div>
+  <div class="filtros" role="group" aria-label="Filtrar posts">
+    <button class="chip" data-f="todos" aria-pressed="true">Todos</button>
+    <button class="chip" data-f="Reels">Reels</button>
+    <button class="chip" data-f="Carrossel">Carrosséis</button>
+    <button class="chip" data-f="Estático">Notes</button>
+    <button class="chip" data-f="pend">Pendentes</button>
+  </div>
+</div></div>
+
+<main><div class="wrap">
+  <section class="feed" aria-labelledby="tFeed">
+    <h2 id="tFeed">Como o feed fica</h2>
+    <p>O mais recente aparece no topo, como no Instagram. Reels, carrosséis e notas se alternam pra o perfil ter ritmo. Toque numa imagem para ir até o post.</p>
+    <div class="grade" id="grade"></div>
+  </section>
+  <div id="lista" style="display:grid;gap:34px"><p>Carregando o calendário…</p></div>
+</div></main>
+
+<footer class="rodape"><div class="wrap">
+  <h2>Enviar as respostas</h2>
+  <p style="margin:0;max-width:62ch">Tudo o que você marca e escreve fica salvo neste link na hora, e a equipe da NEXA vê as mesmas respostas. Se quiser, copie o resumo abaixo.</p>
+  <textarea id="txtResp" readonly aria-label="Resumo das respostas"></textarea>
+  <div class="acoes"><button class="btn sec" id="btnCopiarResp" style="color:#D9A441;border-color:#D9A441">Copiar respostas</button></div>
+</div></footer>
+
+<script>
+(function(){
+  const LS = "wilker-dezjan-aprov-v1";
+  let posts = [], estado = {}, filtro = "todos";
+  try { estado = JSON.parse(localStorage.getItem(LS) || "{}") || {}; } catch (e) { estado = {}; }
+  const $ = (s, r = document) => r.querySelector(s);
+  const el = (t, cls, txt) => { const e = document.createElement(t); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
+  function toast(msg){ const t = el("div", "toast", msg); document.body.appendChild(t); setTimeout(() => t.remove(), 1800); }
+  async function copiar(txt, alvo){
+    try { await navigator.clipboard.writeText(txt); toast("Copiado"); }
+    catch (e) { if (alvo) { alvo.focus(); alvo.select && alvo.select(); } toast("Selecione e copie com Ctrl+C"); }
+  }
+  function salvarLocal(){ try { localStorage.setItem(LS, JSON.stringify(estado)); } catch (e) {} }
+  const SB = "https://lfxsdeprgnoccnqdmpkc.supabase.co/rest/v1/aprovacoes";
+  const SBK = "sb_publishable_mj86U2Lf0QJBJZLob7Wz5w_ch5P2pZ7";
+  const PAG = "wilker-dez26-jan27";
+  const H = { apikey: SBK, "Content-Type": "application/json" };
+  const timers = {}; const quem = {};
+  function nomeCliente(){ try { return localStorage.getItem(LS + "-nome") || ""; } catch (e) { return ""; } }
+  function quando(iso){ try { const d = new Date(iso); return d.toLocaleDateString("pt-BR", {day:"2-digit", month:"2-digit"}) + " " + d.toLocaleTimeString("pt-BR", {hour:"2-digit", minute:"2-digit"}); } catch (e) { return ""; } }
+  function marcaSalvo(id, txt){ const sv = document.getElementById("sv-" + id); if (sv) sv.textContent = txt; }
+  function agendaEnvio(id){
+    clearTimeout(timers[id]); marcaSalvo(id, "Salvando…");
+    timers[id] = setTimeout(async () => {
+      const st = estado[id] || {};
+      try {
+        const r = await fetch(SB + "?on_conflict=pagina,post_id", { method: "POST", headers: { ...H, Prefer: "resolution=merge-duplicates,return=representation" },
+          body: JSON.stringify({ pagina: PAG, post_id: id, status: st.status || "", nota: st.nota || "", nome: nomeCliente() }) });
+        if (!r.ok) throw new Error(r.status);
+        const j = await r.json(); if (j[0]) quem[id] = j[0];
+        marcaSalvo(id, "Salvo ✓ " + (quem[id] ? quando(quem[id].atualizado) : ""));
+      } catch (e) { marcaSalvo(id, "Não salvou: verifique a internet e toque de novo"); }
+    }, 800);
+  }
+  let digitando = false;
+  async function carregaServidor(){
+    try {
+      const r = await fetch(SB + "?pagina=eq." + PAG + "&select=post_id,status,nota,nome,atualizado", { headers: H, cache: "no-store" });
+      if (!r.ok) return;
+      const rows = await r.json(); let mudou = false;
+      rows.forEach(v => {
+        quem[v.post_id] = v;
+        if (timers[v.post_id] && document.getElementById("sv-" + v.post_id)?.textContent === "Salvando…") return;
+        if (v.status !== (estado[v.post_id]?.status || "") || (v.nota || "") !== (estado[v.post_id]?.nota || "")) { estado[v.post_id] = { status: v.status || "", nota: v.nota || "" }; mudou = true; }
+      });
+      if (mudou) { salvarLocal(); if (posts.length && !digitando) render(); else atualizaResumo(); }
+      else if (posts.length) rows.forEach(v => { if (!timers[v.post_id]) marcaSalvo(v.post_id, rotulo(v)); });
+    } catch (e) {}
+  }
+  function rotulo(v){ return v && (v.status || v.nota) ? "Salvo" + (v.nome ? " por " + v.nome : "") + " · " + quando(v.atualizado) : ""; }
+  async function salvar(id){
+    salvarLocal(); atualizaResumo(); agendaEnvio(id);
+  }
+
+  function midiaEl(p){
+    const box = el("div", "arte" + (p.tipo === "Reels" || p.tipo === "Stories" ? " reel" : ""));
+    const tr = el("div", "trilho"); box.appendChild(tr);
+    p.midia.forEach((m, i) => {
+      const s = el("div", "slide");
+      if (m.t === "v") {
+        const v = document.createElement("video");
+        v.src = m.src; v.poster = m.poster; v.preload = "none"; v.playsInline = true; v.setAttribute("playsinline", "");
+        if (p.tipo === "Reels") { v.controls = true; }
+        else { v.muted = true; v.loop = true; v.autoplay = false; v.dataset.auto = "1"; }
+        v.setAttribute("aria-label", p.titulo + " · lâmina " + (i + 1));
+        s.appendChild(v);
+      } else {
+        const im = document.createElement("img"); im.src = m.src; im.loading = "lazy"; im.alt = p.titulo + " · lâmina " + (i + 1); s.appendChild(im);
+      }
+      tr.appendChild(s);
+    });
+    if (p.midia.length > 1) {
+      const n = el("span", "nlam", "1/" + p.midia.length); box.appendChild(n);
+      const pts = el("div", "pontos"); p.midia.forEach((_, i) => pts.appendChild(el("i", i ? "" : "on"))); box.appendChild(pts);
+      tr.addEventListener("scroll", () => {
+        const i = Math.round(tr.scrollLeft / tr.clientWidth);
+        n.textContent = (i + 1) + "/" + p.midia.length;
+        [...pts.children].forEach((d, k) => d.className = k === i ? "on" : "");
+      }, { passive: true });
+    }
+    return box;
+  }
+
+  function postEl(p){
+    const st = estado[p.id] || {};
+    const card = el("article", "post" + (st.status ? " st-" + st.status : "")); card.id = "p-" + p.id; card.dataset.tipo = p.tipo;
+    card.appendChild(midiaEl(p));
+    const info = el("div", "info");
+    const meta = el("div", "meta");
+    meta.appendChild(el("span", "tag", p.tipo === "Estático Notes" ? "Notes" : p.tipo));
+    meta.appendChild(el("span", "", p.id + (p.hora ? " · " + p.hora : "")));
+    if (p.cor) { const c = el("span", "cor"); const i = el("i"); i.style.background = p.cor === "B" ? "var(--azul)" : "var(--limao)"; c.append(i, document.createTextNode(p.cor === "B" ? "bloco azul" : "bloco verde")); meta.appendChild(c); }
+    info.appendChild(meta);
+    info.appendChild(el("h3", "", p.titulo));
+    info.appendChild(el("p", "copy", p.copy));
+    if (p.hashtags) info.appendChild(el("p", "hash", p.hashtags));
+    if (p.obs) info.appendChild(el("p", "obs", p.obs));
+    if (p.tipo !== "Stories") {
+      const ac = el("div", "acoes");
+      const bc = el("button", "btn sec copiar", "Copiar legenda + hashtags");
+      bc.addEventListener("click", () => copiar(p.copy + "\n\n" + p.hashtags));
+      ac.appendChild(bc); info.appendChild(ac);
+    }
+
+    const ap = el("div", "aprov");
+    const lin = el("div", "lin");
+    const bOk = el("button", "op ok", "✓ Aprovado"), bAj = el("button", "op aj", "Ajustar");
+    const ta = document.createElement("textarea"); ta.id = "nota-" + p.id; ta.placeholder = "O que você quer mudar neste post?"; ta.value = st.nota || "";
+    ta.hidden = st.status !== "ajustar"; ta.setAttribute("aria-label", "Ajuste para " + p.titulo); ta.addEventListener("focus", () => digitando = true); ta.addEventListener("blur", () => digitando = false);
+    const sv = el("span", "salvo", rotulo(quem[p.id])); sv.id = "sv-" + p.id;
+    function pinta(){
+      const s = estado[p.id]?.status || "";
+      bOk.setAttribute("aria-pressed", s === "aprovado"); bAj.setAttribute("aria-pressed", s === "ajustar");
+      card.className = "post" + (s ? " st-" + s : ""); ta.hidden = s !== "ajustar";
+    }
+    function marca(s){
+      const atual = estado[p.id]?.status;
+      estado[p.id] = { ...(estado[p.id] || {}), status: atual === s ? "" : s };
+      pinta(); salvar(p.id);
+      if (estado[p.id].status === "ajustar") ta.focus();
+      if (filtro === "pend") setTimeout(render, 600);
+    }
+    bOk.addEventListener("click", () => marca("aprovado"));
+    bAj.addEventListener("click", () => marca("ajustar"));
+    let tm; ta.addEventListener("input", () => { estado[p.id] = { ...(estado[p.id] || {}), nota: ta.value }; clearTimeout(tm); tm = setTimeout(() => { salvar(p.id); }, 700); });
+    lin.append(bOk, bAj, sv); ap.append(lin, ta); info.appendChild(ap);
+    pinta();
+    card.appendChild(info);
+    return card;
+  }
+
+  function visivel(p){
+    const s = estado[p.id]?.status || "";
+    if (filtro === "todos") return true;
+    if (filtro === "pend") return !s;
+    return p.tipo.startsWith(filtro);
+  }
+  let obsV;
+  function render(){
+    const lista = $("#lista"); lista.textContent = "";
+    const dias = {};
+    posts.filter(visivel).forEach(p => (dias[p.data] = dias[p.data] || []).push(p));
+    const chaves = Object.keys(dias).sort();
+    if (!chaves.length) { lista.appendChild(el("p", "", filtro === "pend" ? "Tudo respondido. Agora é só copiar as respostas no fim da página." : "Nenhum post neste filtro.")); }
+    chaves.forEach(k => {
+      const sec = el("section", "dia"); sec.appendChild(el("h2", "", dias[k][0].dia));
+      dias[k].forEach(p => sec.appendChild(postEl(p))); lista.appendChild(sec);
+    });
+    if (obsV) obsV.disconnect();
+    if ("IntersectionObserver" in window) {
+      obsV = new IntersectionObserver(es => es.forEach(e => {
+        const v = e.target;
+        if (e.isIntersecting && e.intersectionRatio > .6) { v.preload = "auto"; v.play().catch(() => {}); } else v.pause();
+      }), { threshold: [0, .6, 1] });
+      lista.querySelectorAll("video[data-auto]").forEach(v => obsV.observe(v));
+    }
+    atualizaResumo();
+  }
+  function atualizaResumo(){
+    let ok = 0, aj = 0;
+    posts.forEach(p => { const s = estado[p.id]?.status; if (s === "aprovado") ok++; else if (s === "ajustar") aj++; });
+    const c = $("#cont"); c.textContent = "";
+    [["Posts", posts.length], ["Aprovados", ok], ["Ajustar", aj], ["Pendentes", posts.length - ok - aj]].forEach(([l, n]) => {
+      const s = el("span"); const b = el("b", "", String(n)); s.append(b, document.createTextNode(" " + l.toLowerCase())); c.appendChild(s);
+    });
+    const linhas = ["Wilker Barbosa · aprovação de dezembro e janeiro", ""];
+    const aprov = posts.filter(p => estado[p.id]?.status === "aprovado").map(p => p.id);
+    linhas.push("APROVADOS (" + aprov.length + "): " + (aprov.join(", ") || "nenhum"), "");
+    const ajs = posts.filter(p => estado[p.id]?.status === "ajustar");
+    linhas.push("AJUSTES (" + ajs.length + "):");
+    ajs.forEach(p => linhas.push("• " + p.id + " " + p.titulo + " (" + p.dia + "): " + ((estado[p.id].nota || "").trim() || "sem detalhe")));
+    const pend = posts.filter(p => !estado[p.id]?.status).map(p => p.id);
+    if (pend.length) linhas.push("", "SEM RESPOSTA (" + pend.length + "): " + pend.join(", "));
+    $("#txtResp").value = linhas.join("\n");
+  }
+  document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => {
+    filtro = b.dataset.f; document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b)); render();
+  }));
+  $("#btnCopiarResp").addEventListener("click", () => copiar($("#txtResp").value, $("#txtResp")));
+  const inNome = $("#nomeCliente");
+  if (inNome) { inNome.value = nomeCliente(); inNome.addEventListener("input", () => { try { localStorage.setItem(LS + "-nome", inNome.value.trim()); } catch (e) {} }); }
+
+  function grade(){
+    const g = $("#grade"); g.textContent = "";
+    const f = posts.filter(p => p.feed).slice().reverse();
+    const falta = (3 - f.length % 3) % 3;
+    for (let i = 0; i < falta; i++) g.appendChild(el("span", "", ""));
+    f.forEach(p => {
+      const a = el("a"); a.href = "#p-" + p.id; a.setAttribute("aria-label", p.titulo + ", " + p.dia);
+      const im = document.createElement("img"); im.src = p.feed; im.loading = "lazy"; im.alt = "";
+      a.append(im, el("small", "", p.data.slice(8) + "/" + p.data.slice(5,7)));
+      a.addEventListener("click", ev => { if (filtro !== "todos") { filtro = "todos"; document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x.dataset.f === "todos")); render(); } });
+      g.appendChild(a);
+    });
+  }
+  fetch("posts.json", { cache: "no-store" }).then(r => r.json()).then(j => { posts = j; grade(); render(); })
+    .catch(() => { $("#lista").textContent = "Não foi possível carregar o calendário. Recarregue a página."; });
+
+  // respostas compartilhadas: carrega do banco e atualiza a cada 10 s
+  carregaServidor(); setInterval(carregaServidor, 10000);
+})();
+</script>
+
+</body>
+</html>
