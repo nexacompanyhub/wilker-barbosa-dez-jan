@@ -27,8 +27,9 @@
   "titulo": "5 sinais de que você virou o gargalo",
   "midia": [
    {
-    "t": "i",
-    "src": "m/C01_01.jpg"
+    "t": "v",
+    "src": "m/C01_mov.mp4",
+    "poster": "m/C01_01.jpg"
    },
    {
     "t": "i",
@@ -57,7 +58,7 @@
   ],
   "copy": "Se tudo precisa chegar no dono, a empresa não está organizada.\n\nPassei por isso e aprendi: uma hora você vira o gargalo do próprio negócio.\n\nArrasta e conta nos comentários: quantos desses sinais você marcou?",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba #gestao #negocios",
-  "obs": "",
+  "obs": "Lâmina 1 em vídeo (motion); as demais são estáticas. A capa do post é o primeiro frame.",
   "hora": "12:00",
   "dia": "terça, 08/12",
   "feed": "m/C01_01.jpg",
@@ -71,13 +72,14 @@
   "titulo": "Dinheiro não resolve empresa desorganizada",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R02.jpg"
+    "t": "v",
+    "src": "m/R02.mp4",
+    "poster": "m/R02.jpg"
    }
   ],
   "copy": "Já passei por caixa apertado. E a primeira reação é sempre a mesma: \"preciso de dinheiro\".\n\nMas empréstimo em empresa desorganizada não tapa o buraco. Só aumenta o tamanho dele.\n\nAntes de buscar dinheiro fora, eu olharia pra dentro:\n• Onde está vazando margem?\n• O que está parado no estoque?\n• Que despesa ninguém revisa há meses?\n\nSalva esse vídeo pra lembrar disso no próximo aperto.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Eu já passei por caixa apertado. E quando você vive isso, a primeira coisa que pensa é: preciso de dinheiro. Empréstimo, limite, qualquer coisa. Só que eu aprendi do jeito difícil: dinheiro numa empresa desorganizada só aumenta o tamanho do buraco. Antes de buscar dinheiro fora, olha pra dentro. Onde tá vazando margem? O que tá parado no estoque? Se você não sabe administrar o que já tem, mais dinheiro não vai te salvar.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "quarta, 09/12",
   "feed": "m/R02.jpg",
@@ -91,13 +93,14 @@
   "titulo": "Lembrete pra mim mesmo",
   "midia": [
    {
-    "t": "i",
-    "src": "m/N01_01.jpg"
+    "t": "v",
+    "src": "m/N01_mov.mp4",
+    "poster": "m/N01_01.jpg"
    }
   ],
   "copy": "Pra quem está carregando a empresa nas costas e ninguém vê. Continua. 🖤",
   "hashtags": "#mentalidade #empreendedor #disciplina",
-  "obs": "",
+  "obs": "Post em vídeo: o texto vai sendo digitado no bloco de notas. Ao publicar, use a arte estática como capa.",
   "hora": "07:30",
   "dia": "quinta, 10/12",
   "feed": "m/N01_01.jpg",
@@ -111,13 +114,14 @@
   "titulo": "Mediocridade é contagiosa",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R03.jpg"
+    "t": "v",
+    "src": "m/R03.mp4",
+    "poster": "m/R03.jpg"
    }
   ],
   "copy": "Mediocridade é contagiosa.\n\nQuando alguém entrega o mínimo e ninguém fala nada, o recado pro resto do time é claro: o mínimo tá bom.\n\nE o time bom, que se esforça de verdade, começa a se perguntar por que continua se esforçando.\n\nNa minha empresa, isso não passa. E na sua?",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Mediocridade é contagiosa. Um funcionário que entrega o mínimo, e ninguém fala nada, ensina o time inteiro que o mínimo tá bom. Na minha empresa, isso não passa.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "sexta, 11/12",
   "feed": "m/R03.jpg",
@@ -175,13 +179,14 @@
   "titulo": "Eu não gostava de aparecer",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R04.jpg"
+    "t": "v",
+    "src": "m/R04.mp4",
+    "poster": "m/R04.jpg"
    }
   ],
   "copy": "Eu sempre fui tímido. Câmera nunca foi minha praia.\n\nMas entendi que, se eu quisesse a empresa maior, eu precisava aparecer mais. Do meu jeito: sem dancinha, sem personagem.\n\nSó falando do que eu vivo todo dia como dono.\n\nVocê não precisa virar outra pessoa pra crescer. Precisa parar de esconder o que já sabe.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Eu sempre fui tímido. Nunca gostei de câmera, de vídeo, de aparecer. Mas chegou uma hora em que eu entendi: se eu quisesse que a empresa crescesse, eu precisava dar a cara. E você não vai me ver fazendo dancinha pra ganhar visualização. Não é meu jeito. Eu só falo do que eu vivo todo dia dentro da empresa. Eu não precisei virar outra pessoa pra aparecer. Só precisei parar de esconder o que eu já sabia.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "domingo, 13/12",
   "feed": "m/R04.jpg",
@@ -195,13 +200,14 @@
   "titulo": "Preço do concorrente",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R05.jpg"
+    "t": "v",
+    "src": "m/R05.mp4",
+    "poster": "m/R05.jpg"
    }
   ],
   "copy": "\"O concorrente vende por 100, eu vou vender por 95.\"\n\nE a sua conta fecha com 95? Você sabe a sua margem? O custo da sua operação?\n\nJá fiz preço mais baixo por estratégia, pra entrar num cliente ou segurar uma conta importante. Mas eu sabia o porquê.\n\nBaixar preço só porque o outro baixou é entrar numa briga sem saber até onde você aguenta.\n\nManda pra aquele amigo que vive de guerra de preço.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “O concorrente vende por cem, você vai lá e coloca noventa e cinco. Mas você sabe se a sua conta fecha com noventa e cinco? Sabe a sua margem? Sabe quanto custa a sua operação? Vender é fácil. Quero ver vender e sobrar dinheiro. Baixar preço só porque o outro baixou não é estratégia. É entrar numa briga sem saber até onde você aguenta.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "segunda, 14/12",
   "feed": "m/R05.jpg",
@@ -215,8 +221,9 @@
   "titulo": "4 erros de preço que matam sua margem",
   "midia": [
    {
-    "t": "i",
-    "src": "m/C03_01.jpg"
+    "t": "v",
+    "src": "m/C03_mov.mp4",
+    "poster": "m/C03_01.jpg"
    },
    {
     "t": "i",
@@ -241,7 +248,7 @@
   ],
   "copy": "Vender é fácil. Difícil é vender e sobrar dinheiro.\n\nJá fiz preço mais baixo por estratégia, mas sempre sabendo o porquê. Preço sem conta é aposta.\n\nQual desses erros você já cometeu? Pode falar, aqui ninguém julga.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba #gestao #negocios",
-  "obs": "",
+  "obs": "Lâmina 1 em vídeo (motion); as demais são estáticas. A capa do post é o primeiro frame.",
   "hora": "12:00",
   "dia": "terça, 15/12",
   "feed": "m/C03_01.jpg",
@@ -255,13 +262,14 @@
   "titulo": "Se tudo passa por você",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R06.jpg"
+    "t": "v",
+    "src": "m/R06.mp4",
+    "poster": "m/R06.jpg"
    }
   ],
   "copy": "Se tudo precisa passar por você, você não tem uma empresa.\n\nVocê tem um emprego. E com o patrão mais exigente que existe: você mesmo.\n\nDono precisa de tempo pra pensar no que vem depois. Quem vive apagando incêndio não constrói nada.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Se tudo na sua empresa precisa passar por você, você não tem uma empresa. Você tem um emprego. E com o pior patrão que existe.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "quarta, 16/12",
   "feed": "m/R06.jpg",
@@ -295,13 +303,14 @@
   "titulo": "Dezembro separa quem planejou",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R07.jpg"
+    "t": "v",
+    "src": "m/R07.mp4",
+    "poster": "m/R07.jpg"
    }
   ],
   "copy": "Dezembro separa quem planejou de quem torceu.\n\n13º, férias, fornecedor, imposto... tudo vence junto.\n\nEmpresa não quebra de uma vez. Ela quebra um pouco por mês, quando ninguém está olhando o caixa.\n\nEm 2027, separa um valor todo mês pra dezembro. Teu eu do fim do ano agradece.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Dezembro é o mês que separa quem planejou de quem torceu. Décimo terceiro, férias, fornecedor, imposto: tudo cai junto. Quem guardou um pouco por mês passa tranquilo. Quem contou com a venda de dezembro pra pagar dezembro tá rezando agora. Empresa não quebra de uma vez. Ela quebra um pouco por mês, quando ninguém tá olhando o caixa.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "sexta, 18/12",
   "feed": "m/R07.jpg",
@@ -355,13 +364,14 @@
   "titulo": "Confiança é o ativo mais caro",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R08.jpg"
+    "t": "v",
+    "src": "m/R08.mp4",
+    "poster": "m/R08.jpg"
    }
   ],
   "copy": "Antes da empresa existir, eu tava procurando serviço.\n\nLiguei pro Alexandre, hoje meu sócio. Ele respondeu: \"quero montar uma oficina com você. Até ela dar dinheiro, eu banco seus custos.\"\n\nNinguém faz isso por qualquer um.\n\nConfiança é o ativo mais caro que existe. E ela se constrói muito antes do negócio.\n\nMarca aqui o seu sócio (ou quem acreditou em você primeiro).",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Antes da minha empresa existir, eu tava procurando serviço. Liguei pro Alexandre, que hoje é meu sócio, perguntando se ele tinha alguma vaga. Ele falou: serviço pra você tem toda hora. Mas eu quero conversar com você antes. A gente sentou numa lanchonete e ele disse: eu quero montar uma oficina com você. E até ela começar a dar dinheiro, eu banco os seus custos. Ninguém faz isso por qualquer um. Confiança é o ativo mais caro que existe. E ela se constrói muito antes do negócio.”. Baseado no depoimento do VT História (arquivo IMG_6486). CONFIRMAR com o Wilker se a história é dele e se pode citar o Alexandre pelo nome.",
+  "obs": "Baseado no depoimento do VT História (arquivo IMG_6486). CONFIRMAR com o Wilker se a história é dele e se pode citar o Alexandre pelo nome.",
   "hora": "18:30",
   "dia": "domingo, 20/12",
   "feed": "m/R08.jpg",
@@ -375,13 +385,14 @@
   "titulo": "Quem ganha no desconto perde no desconto",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R09.jpg"
+    "t": "v",
+    "src": "m/R09.mp4",
+    "poster": "m/R09.jpg"
    }
   ],
   "copy": "Quando você não sabe mostrar valor, tudo vira preço.\n\nE cliente que chega pelo desconto vai embora pelo próximo desconto.\n\nPosicionamento não é arrogância. É clareza do que você entrega e de quanto isso vale.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Quando você não sabe mostrar valor, tudo vira preço. E o cliente que você conquistou no desconto, você perde pro próximo desconto.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "segunda, 21/12",
   "feed": "m/R09.jpg",
@@ -439,13 +450,14 @@
   "titulo": "Ocupado não é construir",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R10.jpg"
+    "t": "v",
+    "src": "m/R10.mp4",
+    "poster": "m/R10.jpg"
    }
   ],
   "copy": "Agenda cheia. Mensagem toda hora. Problema atrás de problema.\n\nMas isso está construindo alguma coisa ou só te prendendo na operação?\n\nApagar incêndio o dia inteiro não é trabalhar muito. É falta de processo.\n\nOcupar o tempo não é o mesmo que construir uma empresa.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Tem empresário que passa o dia inteiro ocupado e não constrói nada. Agenda cheia, mensagem toda hora, problema atrás de problema. Mas a pergunta é: isso tá construindo alguma coisa, ou só tá te prendendo na operação? Apagar incêndio o dia todo não é trabalhar muito. É falta de processo. Ocupar o tempo não é a mesma coisa que construir uma empresa.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "quarta, 23/12",
   "feed": "m/R10.jpg",
@@ -479,13 +491,14 @@
   "titulo": "Natal: o que eu não negocio",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R11.jpg"
+    "t": "v",
+    "src": "m/R11.mp4",
+    "poster": "m/R11.jpg"
    }
   ],
   "copy": "Hoje não tem meta, planilha nem cliente.\n\nHoje é dia de estar com quem me trouxe até aqui: minha esposa, que segurou a barra comigo quando ninguém via, e meus três filhos, o motivo de eu levantar todo dia.\n\nDe tudo que eu construí, eles são a única coisa que eu não negocio.\n\nFeliz Natal. Da minha família pra sua. 🎄",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Hoje não tem meta, não tem planilha, não tem cliente. Hoje é dia de estar com quem me fez chegar até aqui. A minha esposa, que segurou a barra comigo quando ninguém via. E os meus três filhos, que são o motivo de eu levantar todo dia. De tudo que eu construí, eles são a única coisa que eu não negocio. Feliz Natal. Da minha família pra sua.”. Se o Wilker tiver foto ou vídeo da família (pode ser de costas ou sem rosto das crianças), trocamos o B-roll ilustrativo por material real.",
+  "obs": "Se o Wilker tiver foto ou vídeo da família (pode ser de costas ou sem rosto das crianças), trocamos o B-roll ilustrativo por material real.",
   "hora": "18:30",
   "dia": "sexta, 25/12",
   "feed": "m/R11.jpg",
@@ -499,8 +512,9 @@
   "titulo": "O que 2026 me ensinou",
   "midia": [
    {
-    "t": "i",
-    "src": "m/C06_01.jpg"
+    "t": "v",
+    "src": "m/C06_mov.mp4",
+    "poster": "m/C06_01.jpg"
    },
    {
     "t": "i",
@@ -529,7 +543,7 @@
   ],
   "copy": "2026 foi puxado. E foi o ano que mais me ensinou.\n\nArrasta pra ver as 5 lições que eu levo pra 2027.\n\nE você: qual foi a maior lição do seu ano? Me conta aqui embaixo.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba #gestao #negocios",
-  "obs": "",
+  "obs": "Lâmina 1 em vídeo (motion); as demais são estáticas. A capa do post é o primeiro frame.",
   "hora": "12:00",
   "dia": "sábado, 26/12",
   "feed": "m/C06_01.jpg",
@@ -543,13 +557,14 @@
   "titulo": "O \"ano que vem\" nunca chega",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R12.jpg"
+    "t": "v",
+    "src": "m/R12.mp4",
+    "poster": "m/R12.jpg"
    }
   ],
   "copy": "\"Ano que vem eu organizo.\"\n\"Ano que vem eu olho o financeiro.\"\n\"Ano que vem eu contrato direito.\"\n\nEsse ano que vem nunca chega.\n\nVocê não precisa de janeiro pra começar. Precisa de decisão. Qual você vai começar ainda em dezembro?",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Todo fim de ano tem empresário dizendo: ano que vem eu organizo. Ano que vem eu olho o financeiro. Ano que vem eu contrato direito. Esse ano que vem nunca chega. Você não precisa de janeiro pra começar. Precisa de decisão.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "domingo, 27/12",
   "feed": "m/R12.jpg",
@@ -563,13 +578,14 @@
   "titulo": "Crescer exige saber perder",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R13.jpg"
+    "t": "v",
+    "src": "m/R13.mp4",
+    "poster": "m/R13.jpg"
    }
   ],
   "copy": "Crescer também exige perder.\n\nPerder a mania de controlar tudo sozinho.\nPerder cliente que não respeita sua empresa.\nPerder processo que funcionava no começo e hoje trava.\n\nVocê não chega na próxima fase com a cabeça da fase anterior.\n\nO que você precisa perder em 2027?",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Todo mundo quer crescer, mas pouca gente aceita perder o que impede o crescimento. Perder a mania de controlar tudo sozinho. Perder cliente que não respeita a sua empresa. Perder processo que funcionava no começo e hoje trava o negócio. Você não chega na próxima fase com a cabeça da fase anterior.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "segunda, 28/12",
   "feed": "m/R13.jpg",
@@ -583,8 +599,9 @@
   "titulo": "Por que suas metas não saem do papel",
   "midia": [
    {
-    "t": "i",
-    "src": "m/C07_01.jpg"
+    "t": "v",
+    "src": "m/C07_mov.mp4",
+    "poster": "m/C07_01.jpg"
    },
    {
     "t": "i",
@@ -609,7 +626,7 @@
   ],
   "copy": "Todo fim de ano é igual: lista de metas linda em dezembro, esquecida em março.\n\nO problema não é a meta. É o jeito de fazer.\n\nSalva e revisa no dia 1º.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba #gestao #negocios",
-  "obs": "",
+  "obs": "Lâmina 1 em vídeo (motion); as demais são estáticas. A capa do post é o primeiro frame.",
   "hora": "12:00",
   "dia": "terça, 29/12",
   "feed": "m/C07_01.jpg",
@@ -644,13 +661,14 @@
   "titulo": "Pra 2027",
   "midia": [
    {
-    "t": "i",
-    "src": "m/N04_01.jpg"
+    "t": "v",
+    "src": "m/N04_mov.mp4",
+    "poster": "m/N04_01.jpg"
    }
   ],
   "copy": "Minha lista pra 2027 é curta. E inegociável.\n\nO que entra na sua? Escreve aqui embaixo.",
   "hashtags": "#mentalidade #empreendedor #disciplina",
-  "obs": "",
+  "obs": "Post em vídeo: o texto vai sendo digitado no bloco de notas. Ao publicar, use a arte estática como capa.",
   "hora": "07:30",
   "dia": "quinta, 31/12",
   "feed": "m/N04_01.jpg",
@@ -664,13 +682,14 @@
   "titulo": "Ano novo não muda nada",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R15.jpg"
+    "t": "v",
+    "src": "m/R15.mp4",
+    "poster": "m/R15.jpg"
    }
   ],
   "copy": "Ano novo não muda nada. Quem muda é você.\n\nMesma rotina + mesmos hábitos + mesmo jeito de gerir = mesmo resultado.\n\n2027 vai ser o ano de quem decidir.\n\nFeliz ano novo. Agora, bora trabalhar. 🥂",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Ano novo não muda nada. Quem muda é você. Mesma rotina, mesmos hábitos, mesmo jeito de gerir: vai dar o mesmo resultado. Dois mil e vinte e sete vai ser o ano de quem decidir. Feliz ano novo. Agora, bora trabalhar.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "sexta, 01/01",
   "feed": "m/R15.jpg",
@@ -728,13 +747,14 @@
   "titulo": "Planejamento que cabe numa folha",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R16.jpg"
+    "t": "v",
+    "src": "m/R16.mp4",
+    "poster": "m/R16.jpg"
    }
   ],
   "copy": "Planejamento de dono cabe numa folha:\n\n1. Quanto eu quero faturar\n2. Quanto precisa sobrar\n3. Quem vai fazer o quê\n4. O que eu vou PARAR de fazer\n\nSe não cabe numa folha, não sai da gaveta.\n\nSalva e faz o seu ainda essa semana.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Planejamento de dono não é apresentação de cinquenta slides. É uma folha. Quanto eu quero faturar. Quanto precisa sobrar. Quem vai fazer o quê. E o que eu vou parar de fazer. Se o seu planejamento não cabe numa folha, ele não vai sair da gaveta.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "domingo, 03/01",
   "feed": "m/R16.jpg",
@@ -769,8 +789,9 @@
   "titulo": "Reforma tributária 2027 sem juridiquês",
   "midia": [
    {
-    "t": "i",
-    "src": "m/C09_01.jpg"
+    "t": "v",
+    "src": "m/C09_mov.mp4",
+    "poster": "m/C09_01.jpg"
    },
    {
     "t": "i",
@@ -795,7 +816,7 @@
   ],
   "copy": "2027 é o ano em que a reforma tributária sai do papel de verdade.\n\nNão precisa virar especialista. Mas precisa entender o básico pra não errar o preço.\n\nManda pra um empresário que ainda não sabe disso.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba #gestao #negocios",
-  "obs": "Conferir com o contador antes de publicar (LC 214/2025: CBS plena em 2027; IBS gradual de 2029 a 2032; sistema completo em 2033).",
+  "obs": "Lâmina 1 em vídeo (motion); as demais são estáticas. A capa do post é o primeiro frame. Conferir com o contador antes de publicar (LC 214/2025: CBS plena em 2027; IBS gradual de 2029 a 2032; sistema completo em 2033).",
   "hora": "12:00",
   "dia": "terça, 05/01",
   "feed": "m/C09_01.jpg",
@@ -809,13 +830,14 @@
   "titulo": "Reforma tributária: 2027 chegou",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R18.jpg"
+    "t": "v",
+    "src": "m/R18.mp4",
+    "poster": "m/R18.jpg"
    }
   ],
   "copy": "2027 começou e a regra do imposto mudou.\n\nCom a reforma tributária, a CBS passa a valer de vez e substitui PIS e Cofins. Isso mexe com preço, margem e com o crédito do que você compra.\n\nNão precisa virar contador. Mas precisa sentar com o seu AGORA, antes de descobrir o problema na fatura.\n\nInformação é margem. Manda pra um empresário que ainda não sabe disso.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Dois mil e vinte e sete começou, e tem empresário que ainda não sabe que a regra do imposto mudou. A reforma tributária saiu do papel: a CBS entra pra valer e o PIS e a Cofins saem de cena. Isso mexe com preço, com margem e com o jeito que você compra e vende. Eu não sou contador, e você também não precisa ser. Mas o dono que não sentar com o contador agora vai descobrir o tamanho do problema na fatura. Informação é margem.”. Tema técnico: conferir com o contador antes de publicar (LC 214/2025: em 2027 a CBS entra em vigor plena e PIS/Cofins são extintos).",
+  "obs": "Tema técnico: conferir com o contador antes de publicar (LC 214/2025: em 2027 a CBS entra em vigor plena e PIS/Cofins são extintos).",
   "hora": "18:30",
   "dia": "quarta, 06/01",
   "feed": "m/R18.jpg",
@@ -849,13 +871,14 @@
   "titulo": "Quem ensinou o cliente foi você",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R19.jpg"
+    "t": "v",
+    "src": "m/R19.mp4",
+    "poster": "m/R19.jpg"
    }
   ],
   "copy": "\"Meu cliente só quer desconto.\"\n\nQuem ensinou ele a agir assim?\n\nQuando você aceita qualquer condição, o mercado entende que pode mandar na sua margem.\n\nPosicionamento não é arrogância. É clareza.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Muito empresário reclama que o cliente só quer desconto. Mas quem ensinou o cliente a agir assim foi a própria empresa. Posicionamento não é arrogância. É clareza.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "sexta, 08/01",
   "feed": "m/R19.jpg",
@@ -913,13 +936,14 @@
   "titulo": "Comprar bem antes de vender mais",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R20.jpg"
+    "t": "v",
+    "src": "m/R20.mp4",
+    "poster": "m/R20.jpg"
    }
   ],
   "copy": "Uma das viradas da Eletropeças foi começar a comprar direto das fábricas.\n\nMargem melhor, preço mais competitivo e um atacado que a gente nem enxergava.\n\nTem empresário desesperado pra vender mais que nunca parou pra ver se está comprando bem.\n\nNem sempre o problema é vender pouco. É perder dinheiro no que você já faz.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Uma das viradas da Eletropeças foi quando a gente começou a comprar direto das fábricas. Parece detalhe, mas mudou tudo: margem melhor, preço mais competitivo e um atacado que a gente nem enxergava antes. Às vezes o empresário tá desesperado pra vender mais, e nem parou pra ver se tá comprando bem. Nem sempre o problema é vender pouco. É perder dinheiro no que você já faz.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "domingo, 10/01",
   "feed": "m/R20.jpg",
@@ -933,13 +957,14 @@
   "titulo": "IA não vai roubar seu negócio",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R21.jpg"
+    "t": "v",
+    "src": "m/R21.mp4",
+    "poster": "m/R21.jpg"
    }
   ],
   "copy": "A IA não vai roubar o seu negócio.\n\nQuem vai roubar é o concorrente que aprendeu a usar antes de você.\n\nAtendimento, orçamento, cobrança, conteúdo: tem tarefa que leva uma tarde e pode levar 10 minutos.\n\nNão é sobre tecnologia. É sobre tempo de dono, o recurso mais caro da empresa.\n\nVocê já usa IA na sua empresa? Conta aqui.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “A inteligência artificial não vai roubar o seu negócio. Quem vai roubar é o concorrente que aprendeu a usar antes de você. Atendimento, orçamento, cobrança, conteúdo: tem tarefa que hoje leva uma tarde e pode levar dez minutos. Eu não entendo tudo de tecnologia. Mas eu entendo de tempo. E tempo de dono é o recurso mais caro da empresa.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "segunda, 11/01",
   "feed": "m/R21.jpg",
@@ -997,13 +1022,14 @@
   "titulo": "Contrate devagar",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R22.jpg"
+    "t": "v",
+    "src": "m/R22.mp4",
+    "poster": "m/R22.jpg"
    }
   ],
   "copy": "Contrata devagar. Desliga rápido.\n\nA maioria faz o contrário: contrata no desespero e passa um ano tentando consertar quem nunca devia ter entrado.\n\nE quem paga a conta é o time bom, que carrega o peso de quem não entrega.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Contrata devagar e desliga rápido. A maioria faz o contrário: contrata no desespero, e passa um ano tentando consertar quem nunca devia ter entrado. Quem paga a conta é o time bom.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "quarta, 13/01",
   "feed": "m/R22.jpg",
@@ -1037,13 +1063,14 @@
   "titulo": "Conta da empresa não é sua carteira",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R23.jpg"
+    "t": "v",
+    "src": "m/R23.mp4",
+    "poster": "m/R23.jpg"
    }
   ],
   "copy": "Se você mistura a conta da empresa com a sua, você não sabe se a empresa dá lucro.\n\nE a regra mudou: retirada de lucros acima de R$ 50 mil por mês, da mesma empresa, passou a ter imposto na fonte.\n\nPró-labore definido. Retirada planejada. Conta separada.\n\nÉ o básico. E o básico ainda é o que mais falta.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Se você mistura a conta da empresa com a sua, você não sabe se a empresa dá lucro. E a regra mudou: retirada de lucro acima de cinquenta mil por mês agora tem imposto na fonte. Mais um motivo pra parar de tratar o caixa da empresa como a sua carteira. Pró-labore definido, retirada planejada, conta separada. É o básico. E o básico ainda é o que mais falta.”. Conferir com o contador (Lei 15.270/2025: retenção de 10% sobre lucros e dividendos acima de R$ 50 mil/mês por pessoa física, desde 2026).",
+  "obs": "Conferir com o contador (Lei 15.270/2025: retenção de 10% sobre lucros e dividendos acima de R$ 50 mil/mês por pessoa física, desde 2026).",
   "hora": "18:30",
   "dia": "sexta, 15/01",
   "feed": "m/R23.jpg",
@@ -1057,8 +1084,9 @@
   "titulo": "Fluxo de caixa: o mínimo semanal",
   "midia": [
    {
-    "t": "i",
-    "src": "m/C12_01.jpg"
+    "t": "v",
+    "src": "m/C12_mov.mp4",
+    "poster": "m/C12_01.jpg"
    },
    {
     "t": "i",
@@ -1087,7 +1115,7 @@
   ],
   "copy": "15 minutos por semana. É o que separa o dono que dorme tranquilo do que vive de susto.\n\nSalva e faz isso toda segunda de manhã.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba #gestao #negocios",
-  "obs": "",
+  "obs": "Lâmina 1 em vídeo (motion); as demais são estáticas. A capa do post é o primeiro frame.",
   "hora": "12:00",
   "dia": "sábado, 16/01",
   "feed": "m/C12_01.jpg",
@@ -1101,13 +1129,14 @@
   "titulo": "O maior legado é o exemplo",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R24.jpg"
+    "t": "v",
+    "src": "m/R24.mp4",
+    "poster": "m/R24.jpg"
    }
   ],
   "copy": "Meus filhos não veem o boleto, a reunião, a dor de cabeça.\n\nEles veem o pai saindo cedo e chegando cansado.\n\nPor isso faço questão de mostrar que trabalho não é castigo. É o jeito de construir algo que dure mais que a gente.\n\nO maior legado não é a empresa. É o exemplo.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Os meus filhos não veem o boleto, a reunião, a dor de cabeça. Eles veem o pai saindo cedo e chegando cansado. Por isso eu faço questão de mostrar pra eles que trabalho não é castigo. É o jeito de construir alguma coisa que dure mais que a gente. O maior legado que eu posso deixar não é a empresa. É o exemplo.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "domingo, 17/01",
   "feed": "m/R24.jpg",
@@ -1121,13 +1150,14 @@
   "titulo": "Faturamento é vaidade",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R25.jpg"
+    "t": "v",
+    "src": "m/R25.mp4",
+    "poster": "m/R25.jpg"
    }
   ],
   "copy": "Faturar R$ 100 mil por mês e não sobrar nada não é crescer.\n\nÉ trabalhar de graça, com mais estresse.\n\nFaturamento é vaidade.\nLucro é sanidade.\nCaixa é realidade.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Faturar cem mil por mês e não sobrar nada não é crescer. É trabalhar de graça, com mais estresse. Faturamento é vaidade. Lucro é sanidade. Caixa é realidade.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "segunda, 18/01",
   "feed": "m/R25.jpg",
@@ -1185,13 +1215,14 @@
   "titulo": "Cobrar é respeitar",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R26.jpg"
+    "t": "v",
+    "src": "m/R26.mp4",
+    "poster": "m/R26.jpg"
    }
   ],
   "copy": "Tem dono com medo de cobrar o time.\n\nEu penso diferente: cobrar é respeitar. É dizer \"eu acredito que você entrega mais\".\n\nO que desrespeita o time é aceitar qualquer coisa. Porque, quando você aceita o mínimo de um, diz pro resto que o esforço deles não faz diferença.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Tem dono que tem medo de cobrar o time. Acha que vai ficar chato, que vai perder funcionário. Eu penso diferente: cobrar é respeitar. É mostrar que eu acredito que a pessoa consegue entregar mais. O que desrespeita o time é aceitar qualquer coisa. Porque quando você aceita o mínimo de um, você tá dizendo pro resto que o esforço deles não faz diferença.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "quarta, 20/01",
   "feed": "m/R26.jpg",
@@ -1225,13 +1256,14 @@
   "titulo": "Toda fase exige um novo dono",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R27.jpg"
+    "t": "v",
+    "src": "m/R27.mp4",
+    "poster": "m/R27.jpg"
    }
   ],
   "copy": "A estratégia que fez sua empresa nascer pode ser a mesma que está impedindo ela de crescer.\n\nAtender tudo, decidir tudo, controlar tudo na cabeça: funciona no começo. Depois trava.\n\nToda fase exige uma nova versão do dono.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “A estratégia que fez a sua empresa nascer pode ser a mesma que tá impedindo ela de crescer. Toda fase exige uma nova versão do dono.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "sexta, 22/01",
   "feed": "m/R27.jpg",
@@ -1245,8 +1277,9 @@
   "titulo": "Erros que eu cometi como empresário",
   "midia": [
    {
-    "t": "i",
-    "src": "m/C14_01.jpg"
+    "t": "v",
+    "src": "m/C14_mov.mp4",
+    "poster": "m/C14_01.jpg"
    },
    {
     "t": "i",
@@ -1275,7 +1308,7 @@
   ],
   "copy": "Ninguém posta os erros. Eu vou postar os meus.\n\nCada um desses me custou dinheiro, tempo ou gente boa. Qual erro te ensinou mais?",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba #gestao #negocios",
-  "obs": "Itens 1, 2 e 5 vêm das falas do Wilker. Validar com ele os itens 3 e 4.",
+  "obs": "Lâmina 1 em vídeo (motion); as demais são estáticas. A capa do post é o primeiro frame. Itens 1, 2 e 5 vêm das falas do Wilker. Validar com ele os itens 3 e 4.",
   "hora": "12:00",
   "dia": "sábado, 23/01",
   "feed": "m/C14_01.jpg",
@@ -1289,13 +1322,14 @@
   "titulo": "A fase da obra",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R28.jpg"
+    "t": "v",
+    "src": "m/R28.mp4",
+    "poster": "m/R28.jpg"
    }
   ],
   "copy": "Em 2026 tomei uma das decisões mais difíceis: reconstruir a loja inteira.\n\nObra, poeira, cliente reclamando, dinheiro saindo. Teve dia em que me perguntei se valia a pena.\n\nValeu.\n\nÀs vezes, pra crescer, você precisa aceitar ficar pior por um tempo. Quem não aguenta a fase da obra nunca vê o prédio pronto.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Em dois mil e vinte e seis eu tomei uma das decisões mais difíceis: reconstruir a loja inteira. Obra, poeira, cliente reclamando, dinheiro saindo. Teve dia em que eu me perguntei se valia a pena. Valeu. Hoje a estrutura tá do tamanho da marca. Às vezes, pra crescer, você precisa aceitar ficar pior por um tempo. Quem não aguenta a fase da obra nunca vê o prédio pronto.”. Usa os takes reais de antes e depois da loja. Validar com o Wilker os detalhes da reforma.",
+  "obs": "Usa os takes reais de antes e depois da loja. Validar com o Wilker os detalhes da reforma.",
   "hora": "18:30",
   "dia": "domingo, 24/01",
   "feed": "m/R28.jpg",
@@ -1309,13 +1343,14 @@
   "titulo": "Não é vender mais, é vender certo",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R29.jpg"
+    "t": "v",
+    "src": "m/R29.mp4",
+    "poster": "m/R29.jpg"
    }
   ],
   "copy": "Talvez o seu problema não seja vender pouco. Seja vender mal.\n\n• Margem baixa\n• Cliente errado\n• Promessa que não dá pra cumprir\n• Venda que você não recebe\n\nVenda ruim gera movimento, desgaste e uma falsa sensação de crescimento.\n\nNão é vender mais. É vender certo.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Você acha que o problema é vender pouco. Mas talvez o problema seja vender mal. Margem baixa, cliente errado, promessa que não dá pra cumprir, venda que você não recebe. Venda ruim não sustenta empresa. Só gera movimento, desgaste e uma falsa sensação de crescimento. Não é vender mais. É vender certo.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "segunda, 25/01",
   "feed": "m/R29.jpg",
@@ -1373,13 +1408,14 @@
   "titulo": "Oportunidade sem processo vira sorte",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R30.jpg"
+    "t": "v",
+    "src": "m/R30.mp4",
+    "poster": "m/R30.jpg"
    }
   ],
   "copy": "Sua empresa não precisa de mais oportunidade. Precisa parar de desperdiçar as que já tem.\n\nResposta lenta, atendimento fraco, nenhum acompanhamento: e a venda que estava na mão escapa.\n\nOportunidade sem processo vira sorte. E empresa não pode depender de sorte.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “A sua empresa não precisa de mais oportunidade. Precisa parar de desperdiçar as que já tem. Oportunidade sem processo vira sorte. E empresa não pode depender de sorte.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "quarta, 27/01",
   "feed": "m/R30.jpg",
@@ -1393,13 +1429,14 @@
   "titulo": "Se você está cansado",
   "midia": [
    {
-    "t": "i",
-    "src": "m/N08_01.jpg"
+    "t": "v",
+    "src": "m/N08_mov.mp4",
+    "poster": "m/N08_01.jpg"
    }
   ],
   "copy": "Dia difícil? Descansa. Mas não desiste. 🖤",
   "hashtags": "#mentalidade #empreendedor #disciplina",
-  "obs": "",
+  "obs": "Post em vídeo: o texto vai sendo digitado no bloco de notas. Ao publicar, use a arte estática como capa.",
   "hora": "07:30",
   "dia": "quinta, 28/01",
   "feed": "m/N08_01.jpg",
@@ -1433,8 +1470,9 @@
   "titulo": "Regras do mercado que eu quebro",
   "midia": [
    {
-    "t": "i",
-    "src": "m/C16_01.jpg"
+    "t": "v",
+    "src": "m/C16_mov.mp4",
+    "poster": "m/C16_01.jpg"
    },
    {
     "t": "i",
@@ -1463,7 +1501,7 @@
   ],
   "copy": "Tem \"verdade\" do mercado que só serve pra manter todo mundo no mesmo lugar.\n\nEssas eu quebro sem culpa. E você, qual regra quebra?",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba #gestao #negocios",
-  "obs": "",
+  "obs": "Lâmina 1 em vídeo (motion); as demais são estáticas. A capa do post é o primeiro frame.",
   "hora": "12:00",
   "dia": "sábado, 30/01",
   "feed": "m/C16_01.jpg",
