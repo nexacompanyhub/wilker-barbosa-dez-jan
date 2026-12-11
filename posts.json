@@ -1,113 +1,5 @@
 [
  {
-  "id": "R01",
-  "data": "2026-12-07",
-  "tipo": "Reels",
-  "titulo": "Ninguém vai salvar sua empresa",
-  "midia": [
-   {
-    "t": "v",
-    "src": "m/R01.mp4",
-    "poster": "m/R01.jpg"
-   }
-  ],
-  "copy": "Ninguém vai vir salvar a sua empresa.\n\nNem banco. Nem governo. Nem aquele cliente grande que vai \"resolver tudo\".\n\nQuem salva empresa é dono que encara o número de frente e toma a decisão que ninguém quer tomar.\n\nSe esse vídeo te incomodou, ele era pra você. Comenta \"DECISÃO\" se você tá nessa fase.",
-  "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "",
-  "hora": "18:30",
-  "dia": "segunda, 07/12",
-  "feed": "m/R01.jpg",
-  "estilo": "IMPACTO",
-  "pilar": "Mentalidade"
- },
- {
-  "id": "C01",
-  "data": "2026-12-08",
-  "tipo": "Carrossel",
-  "titulo": "5 sinais de que você virou o gargalo",
-  "midia": [
-   {
-    "t": "v",
-    "src": "m/C01_mov.mp4",
-    "poster": "m/C01_01.jpg"
-   },
-   {
-    "t": "i",
-    "src": "m/C01_02.jpg"
-   },
-   {
-    "t": "i",
-    "src": "m/C01_03.jpg"
-   },
-   {
-    "t": "i",
-    "src": "m/C01_04.jpg"
-   },
-   {
-    "t": "i",
-    "src": "m/C01_05.jpg"
-   },
-   {
-    "t": "i",
-    "src": "m/C01_06.jpg"
-   },
-   {
-    "t": "i",
-    "src": "m/C01_07.jpg"
-   }
-  ],
-  "copy": "Se tudo precisa chegar no dono, a empresa não está organizada.\n\nPassei por isso e aprendi: uma hora você vira o gargalo do próprio negócio.\n\nArrasta e conta nos comentários: quantos desses sinais você marcou?",
-  "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba #gestao #negocios",
-  "obs": "Lâmina 1 em vídeo (motion); as demais são estáticas. A capa do post é o primeiro frame.",
-  "hora": "12:00",
-  "dia": "terça, 08/12",
-  "feed": "m/C01_01.jpg",
-  "estilo": "",
-  "pilar": "Gestão"
- },
- {
-  "id": "R02",
-  "data": "2026-12-09",
-  "tipo": "Reels",
-  "titulo": "Dinheiro não resolve empresa desorganizada",
-  "midia": [
-   {
-    "t": "v",
-    "src": "m/R02.mp4",
-    "poster": "m/R02.jpg"
-   }
-  ],
-  "copy": "Já passei por caixa apertado. E a primeira reação é sempre a mesma: \"preciso de dinheiro\".\n\nMas empréstimo em empresa desorganizada não tapa o buraco. Só aumenta o tamanho dele.\n\nAntes de buscar dinheiro fora, eu olharia pra dentro:\n• Onde está vazando margem?\n• O que está parado no estoque?\n• Que despesa ninguém revisa há meses?\n\nSalva esse vídeo pra lembrar disso no próximo aperto.",
-  "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "",
-  "hora": "18:30",
-  "dia": "quarta, 09/12",
-  "feed": "m/R02.jpg",
-  "estilo": "PAPO",
-  "pilar": "Gestão"
- },
- {
-  "id": "N01",
-  "data": "2026-12-10",
-  "tipo": "Estático Notes",
-  "titulo": "Lembrete pra mim mesmo",
-  "midia": [
-   {
-    "t": "v",
-    "src": "m/N01_mov.mp4",
-    "poster": "m/N01_01.jpg"
-   }
-  ],
-  "copy": "Pra quem está carregando a empresa nas costas e ninguém vê. Continua. 🖤",
-  "hashtags": "#mentalidade #empreendedor #disciplina",
-  "obs": "Post em vídeo: o texto vai sendo digitado no bloco de notas. Ao publicar, use a arte estática como capa.",
-  "hora": "07:30",
-  "dia": "quinta, 10/12",
-  "feed": "m/N01_01.jpg",
-  "estilo": "",
-  "pilar": ""
- },
- {
   "id": "R03",
   "data": "2026-12-11",
   "tipo": "Reels",
@@ -173,6 +65,48 @@
   "pilar": "Gestão"
  },
  {
+  "id": "R01",
+  "data": "2026-12-12",
+  "tipo": "Reels",
+  "titulo": "Ninguém vai salvar sua empresa",
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/R01.mp4",
+    "poster": "m/R01.jpg"
+   }
+  ],
+  "copy": "Ninguém vai vir salvar a sua empresa.\n\nNem banco. Nem governo. Nem aquele cliente grande que vai \"resolver tudo\".\n\nQuem salva empresa é dono que encara o número de frente e toma a decisão que ninguém quer tomar.\n\nSe esse vídeo te incomodou, ele era pra você. Comenta \"DECISÃO\" se você tá nessa fase.",
+  "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
+  "obs": "Remanejado: estava para 07/12.",
+  "hora": "18:30",
+  "dia": "sábado, 12/12",
+  "feed": "m/R01.jpg",
+  "estilo": "IMPACTO",
+  "pilar": "Mentalidade"
+ },
+ {
+  "id": "E01",
+  "data": "2026-12-13",
+  "tipo": "Reels",
+  "titulo": "Um dia inteiro só pra cultura",
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/E01.mp4",
+    "poster": "m/E01.jpg"
+   }
+  ],
+  "copy": "Final de ano, a gente sempre separa um momento só pra empresa.\n\nEsse ano foi diferente: fizemos o primeiro evento de cultura da Eletropeças. Um dia de treinamento com a liderança e, no dia seguinte, a equipe inteira.\n\nPorque é a empresa que sustenta cada um de nós. E quem cuida dela, cuida do próprio sonho.\n\nVocê já parou um dia inteiro pra falar de cultura com o seu time? Comenta \"CULTURA\" que eu te conto como foi.",
+  "hashtags": "#culturaorganizacional #gestaodepessoas #empresario #donodenegocio #lideranca #uberaba #eletropecas",
+  "obs": "Vídeo novo, feito com as falas reais do primeiro evento de cultura da Eletropeças.",
+  "hora": "12:00",
+  "dia": "domingo, 13/12",
+  "feed": "m/E01.jpg",
+  "estilo": "HISTORIA",
+  "pilar": "Cultura (evento)"
+ },
+ {
   "id": "R04",
   "data": "2026-12-13",
   "tipo": "Reels",
@@ -192,6 +126,48 @@
   "feed": "m/R04.jpg",
   "estilo": "HISTORIA",
   "pilar": "Bastidor"
+ },
+ {
+  "id": "N01",
+  "data": "2026-12-14",
+  "tipo": "Estático Notes",
+  "titulo": "Lembrete pra mim mesmo",
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/N01_mov.mp4",
+    "poster": "m/N01_01.jpg"
+   }
+  ],
+  "copy": "Pra quem está carregando a empresa nas costas e ninguém vê. Continua. 🖤",
+  "hashtags": "#mentalidade #empreendedor #disciplina",
+  "obs": "Post em vídeo: o texto vai sendo digitado no bloco de notas. Ao publicar, use a arte estática como capa. Remanejado: estava para 10/12.",
+  "hora": "07:30",
+  "dia": "segunda, 14/12",
+  "feed": "m/N01_01.jpg",
+  "estilo": "",
+  "pilar": ""
+ },
+ {
+  "id": "E02",
+  "data": "2026-12-14",
+  "tipo": "Reels",
+  "titulo": "Dispensei 10. Doeu.",
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/E02.mp4",
+    "poster": "m/E02.jpg"
+   }
+  ],
+  "copy": "Esse ano, entre setembro e outubro, uns 10 colaboradores saíram da empresa.\n\nDói. Machuca. Não é legal dispensar ninguém.\n\nMas quem não está de acordo com a cultura não pode ficar só porque a conversa é difícil. O que é falado não tem duas conversas.\n\nTrecho do nosso primeiro evento de cultura, falando pra equipe inteira.\n\nVocê já teve que tomar essa decisão? Comenta \"DOEU\" se sim.",
+  "hashtags": "#culturaorganizacional #gestaodepessoas #empresario #donodenegocio #lideranca #uberaba #eletropecas",
+  "obs": "Vídeo novo, feito com as falas reais do primeiro evento de cultura da Eletropeças. Ele fala publicamente dos ~10 desligamentos de set/out. Confirmar com o Wilker se quer expor isso.",
+  "hora": "12:00",
+  "dia": "segunda, 14/12",
+  "feed": "m/E02.jpg",
+  "estilo": "IMPACTO",
+  "pilar": "Cultura (evento)"
  },
  {
   "id": "R05",
@@ -256,6 +232,48 @@
   "pilar": "Gestão"
  },
  {
+  "id": "R02",
+  "data": "2026-12-15",
+  "tipo": "Reels",
+  "titulo": "Dinheiro não resolve empresa desorganizada",
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/R02.mp4",
+    "poster": "m/R02.jpg"
+   }
+  ],
+  "copy": "Já passei por caixa apertado. E a primeira reação é sempre a mesma: \"preciso de dinheiro\".\n\nMas empréstimo em empresa desorganizada não tapa o buraco. Só aumenta o tamanho dele.\n\nAntes de buscar dinheiro fora, eu olharia pra dentro:\n• Onde está vazando margem?\n• O que está parado no estoque?\n• Que despesa ninguém revisa há meses?\n\nSalva esse vídeo pra lembrar disso no próximo aperto.",
+  "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
+  "obs": "Remanejado: estava para 09/12.",
+  "hora": "18:30",
+  "dia": "terça, 15/12",
+  "feed": "m/R02.jpg",
+  "estilo": "PAPO",
+  "pilar": "Gestão"
+ },
+ {
+  "id": "E03",
+  "data": "2026-12-16",
+  "tipo": "Reels",
+  "titulo": "Mais barato, mas não volta",
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/E03.mp4",
+    "poster": "m/E03.jpg"
+   }
+  ],
+  "copy": "Você já deixou de voltar numa loja mais barata só porque foi mal atendido?\n\nEu já. E é por isso que, na Eletropeças, eu não abro mão de duas coisas: qualidade do serviço e atendimento.\n\nPreço chama o cliente uma vez. Atendimento faz ele voltar.\n\nE hoje tem carro e caminhão que a nossa equipe arrumou rodando do Amazonas ao Rio Grande do Sul.\n\nSalva esse vídeo e manda pro seu time de atendimento.",
+  "hashtags": "#culturaorganizacional #gestaodepessoas #empresario #donodenegocio #lideranca #uberaba #eletropecas",
+  "obs": "Vídeo novo, feito com as falas reais do primeiro evento de cultura da Eletropeças.",
+  "hora": "12:00",
+  "dia": "quarta, 16/12",
+  "feed": "m/E03.jpg",
+  "estilo": "PAPO",
+  "pilar": "Cultura (evento)"
+ },
+ {
   "id": "R06",
   "data": "2026-12-16",
   "tipo": "Reels",
@@ -295,6 +313,72 @@
   "feed": "m/N02_01.jpg",
   "estilo": "",
   "pilar": ""
+ },
+ {
+  "id": "C01",
+  "data": "2026-12-17",
+  "tipo": "Carrossel",
+  "titulo": "5 sinais de que você virou o gargalo",
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/C01_mov.mp4",
+    "poster": "m/C01_01.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/C01_02.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/C01_03.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/C01_04.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/C01_05.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/C01_06.jpg"
+   },
+   {
+    "t": "i",
+    "src": "m/C01_07.jpg"
+   }
+  ],
+  "copy": "Se tudo precisa chegar no dono, a empresa não está organizada.\n\nPassei por isso e aprendi: uma hora você vira o gargalo do próprio negócio.\n\nArrasta e conta nos comentários: quantos desses sinais você marcou?",
+  "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba #gestao #negocios",
+  "obs": "Lâmina 1 em vídeo (motion); as demais são estáticas. A capa do post é o primeiro frame. Remanejado: estava para 08/12.",
+  "hora": "12:00",
+  "dia": "quinta, 17/12",
+  "feed": "m/C01_01.jpg",
+  "estilo": "",
+  "pilar": "Gestão"
+ },
+ {
+  "id": "E04",
+  "data": "2026-12-18",
+  "tipo": "Reels",
+  "titulo": "Toda mudança dói",
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/E04.mp4",
+    "poster": "m/E04.jpg"
+   }
+  ],
+  "copy": "Quando eu comecei a colocar meta na oficina, ouvi: \"isso aí é muito difícil\".\n\nNormal. Toda mudança dói quando mexe na zona de conforto.\n\nEu respondi: calma, confia que dá certo. Ele comprou a ideia, foi pra cima, e hoje fatura bem mais do que faturava. Ele ganha mais. A empresa ganha mais.\n\nMeta não é pra ser fácil. Mas também não é impossível.\n\nVocê já colocou meta pra sua equipe? Comenta \"META\" e me conta como foi.",
+  "hashtags": "#culturaorganizacional #gestaodepessoas #empresario #donodenegocio #lideranca #uberaba #eletropecas",
+  "obs": "Vídeo novo, feito com as falas reais do primeiro evento de cultura da Eletropeças.",
+  "hora": "12:00",
+  "dia": "sexta, 18/12",
+  "feed": "m/E04.jpg",
+  "estilo": "HISTORIA",
+  "pilar": "Cultura (evento)"
  },
  {
   "id": "R07",
@@ -358,6 +442,48 @@
   "pilar": "Cultura"
  },
  {
+  "id": "E05",
+  "data": "2026-12-19",
+  "tipo": "Reels",
+  "titulo": "O que você tolera vira cultura",
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/E05.mp4",
+    "poster": "m/E05.jpg"
+   }
+  ],
+  "copy": "\"Tudo aquilo que a gente tolera vira padrão e vira cultura.\"\n\nFrase da Carol Mira, mentora do Grupo Acelerador, no primeiro evento de cultura da Eletropeças.\n\nSe a sua empresa aceita desculpa pra tudo, você não tem um problema de equipe. Você tem uma cultura de acomodação. E quem deixou foi você.\n\nManda esse vídeo pro seu sócio. Ou guarda pra lembrar na próxima vez que for deixar passar.",
+  "hashtags": "#culturaorganizacional #gestaodepessoas #empresario #donodenegocio #lideranca #uberaba #eletropecas",
+  "obs": "Vídeo novo, feito com as falas reais do primeiro evento de cultura da Eletropeças. Fala da Carol Mira: marcar o @ dela na legenda/colaboração, se ela tiver.",
+  "hora": "18:30",
+  "dia": "sábado, 19/12",
+  "feed": "m/E05.jpg",
+  "estilo": "PAPO",
+  "pilar": "Cultura (evento)"
+ },
+ {
+  "id": "E06",
+  "data": "2026-12-20",
+  "tipo": "Reels",
+  "titulo": "Empresa não é ONG",
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/E06.mp4",
+    "poster": "m/E06.jpg"
+   }
+  ],
+  "copy": "Faturamento é marco. Lucro é o que paga a conta.\n\nEmpresa não é ONG: precisa pagar fornecedor, imposto, equipe e o próprio dono. Faturar muito sem lucro não adianta nada.\n\nE na Eletropeças uma parte desse lucro sempre volta pra equipe: bônus, meta, participação nos lucros.\n\nPorque eu não quero crescer sozinho.\n\nVocê divide resultado com o seu time? Comenta \"LUCRO\".",
+  "hashtags": "#culturaorganizacional #gestaodepessoas #empresario #donodenegocio #lideranca #uberaba #eletropecas",
+  "obs": "Vídeo novo, feito com as falas reais do primeiro evento de cultura da Eletropeças. No fundo aparece o slide com a meta de faturamento e a margem (12 milhões / 42%). Confirmar com o Wilker se pode mostrar.",
+  "hora": "12:00",
+  "dia": "domingo, 20/12",
+  "feed": "m/E06.jpg",
+  "estilo": "IMPACTO",
+  "pilar": "Cultura (evento)"
+ },
+ {
   "id": "R08",
   "data": "2026-12-20",
   "tipo": "Reels",
@@ -377,6 +503,27 @@
   "feed": "m/R08.jpg",
   "estilo": "HISTORIA",
   "pilar": "Bastidor"
+ },
+ {
+  "id": "E07",
+  "data": "2026-12-21",
+  "tipo": "Reels",
+  "titulo": "Aceita, adequa e acabou",
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/E07.mp4",
+    "poster": "m/E07.jpg"
+   }
+  ],
+  "copy": "\"Ah, mas eu sempre fiz assim.\"\n\nToda empresa que cresce muda processo. E toda mudança vai incomodar alguém.\n\nMinha regra é simples: aceita, adequa e acabou. Quanto mais rápido você aceita a mudança, menos você sofre.\n\nInflexibilidade é uma das atitudes que a gente não aceita na Eletropeças.\n\nMarca aqui alguém que precisa ouvir isso.",
+  "hashtags": "#culturaorganizacional #gestaodepessoas #empresario #donodenegocio #lideranca #uberaba #eletropecas",
+  "obs": "Vídeo novo, feito com as falas reais do primeiro evento de cultura da Eletropeças.",
+  "hora": "12:00",
+  "dia": "segunda, 21/12",
+  "feed": "m/E07.jpg",
+  "estilo": "PAPO",
+  "pilar": "Cultura (evento)"
  },
  {
   "id": "R09",
@@ -442,6 +589,48 @@
   "feed": "m/C05_01.jpg",
   "estilo": "",
   "pilar": "Gestão"
+ },
+ {
+  "id": "E08",
+  "data": "2026-12-22",
+  "tipo": "Reels",
+  "titulo": "Zelo começa na luz do banheiro",
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/E08.mp4",
+    "poster": "m/E08.jpg"
+   }
+  ],
+  "copy": "Zelo não começa no grande projeto. Começa no lixo no chão e na luz do banheiro que ficou acesa.\n\nEu já vi essa luz ligada mil vezes. E sempre penso: o que custa apertar o botão?\n\nQuem não cuida do pequeno não vai cuidar do grande. Falta de zelo é um padrão que a gente não aceita na Eletropeças.\n\nNa sua empresa, qual é a \"luz do banheiro\"? Comenta \"ZELO\" e me conta.",
+  "hashtags": "#culturaorganizacional #gestaodepessoas #empresario #donodenegocio #lideranca #uberaba #eletropecas",
+  "obs": "Vídeo novo, feito com as falas reais do primeiro evento de cultura da Eletropeças.",
+  "hora": "18:30",
+  "dia": "terça, 22/12",
+  "feed": "m/E08.jpg",
+  "estilo": "PAPO",
+  "pilar": "Cultura (evento)"
+ },
+ {
+  "id": "E09",
+  "data": "2026-12-23",
+  "tipo": "Reels",
+  "titulo": "O não é a graxa na mão",
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/E09.mp4",
+    "poster": "m/E09.jpg"
+   }
+  ],
+  "copy": "Cliente chegou na Eletropeças com um serviço que não era nosso. A gente indicou um mecânico bom e ele foi lá resolver.\n\nVendeu? Não. Faturou? Não.\n\nMas ganhou um cara que respeita a empresa e vai indicar pra outras pessoas.\n\nE sobre ouvir não: o não é a graxa na mão do eletricista. É impossível trabalhar sem sujar a mão. É impossível vender sem receber não.\n\nQuantos nãos você ouviu essa semana? Comenta \"GRAXA\".",
+  "hashtags": "#culturaorganizacional #gestaodepessoas #empresario #donodenegocio #lideranca #uberaba #eletropecas",
+  "obs": "Vídeo novo, feito com as falas reais do primeiro evento de cultura da Eletropeças.",
+  "hora": "12:00",
+  "dia": "quarta, 23/12",
+  "feed": "m/E09.jpg",
+  "estilo": "HISTORIA",
+  "pilar": "Cultura (evento)"
  },
  {
   "id": "R10",
@@ -570,6 +759,27 @@
   "feed": "m/R12.jpg",
   "estilo": "IMPACTO",
   "pilar": "Mentalidade"
+ },
+ {
+  "id": "E10",
+  "data": "2026-12-28",
+  "tipo": "Reels",
+  "titulo": "Seu sucesso não depende do dono",
+  "midia": [
+   {
+    "t": "v",
+    "src": "m/E10.mp4",
+    "poster": "m/E10.jpg"
+   }
+  ],
+  "copy": "O que a Carol Mira, mentora do Grupo Acelerador, deixou pra nossa equipe no primeiro evento de cultura da Eletropeças:\n\n\"O teu sucesso não depende do seu líder. Não depende do dono. Depende de você.\"\n\nSeja quem faz mais, quem ajuda o colega, quem quer aprender. Lá na frente essa conta fecha.\n\nObrigado, time. 2027 vem aí. 1, 2, 3... ACELERA!\n\nMarca alguém do seu time que precisa ver isso.",
+  "hashtags": "#culturaorganizacional #gestaodepessoas #empresario #donodenegocio #lideranca #uberaba #eletropecas",
+  "obs": "Vídeo novo, feito com as falas reais do primeiro evento de cultura da Eletropeças. Fala da Carol Mira: marcar o @ dela na legenda/colaboração, se ela tiver.",
+  "hora": "12:00",
+  "dia": "segunda, 28/12",
+  "feed": "m/E10.jpg",
+  "estilo": "HISTORIA",
+  "pilar": "Cultura (evento)"
  },
  {
   "id": "R13",
@@ -1450,13 +1660,14 @@
   "titulo": "Respeita quem gera emprego",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R31.jpg"
+    "t": "v",
+    "src": "m/R31.mp4",
+    "poster": "m/R31.jpg"
    }
   ],
   "copy": "No Brasil, quem empreende muitas vezes é tratado como vilão.\n\nPaga imposto alto, gera emprego, assume o risco sozinho... e ainda ouve que \"só pensa em dinheiro\".\n\nNão peço aplauso. Mas sei o peso de cada carteira assinada.\n\nPor trás de cada salário pago em dia tem um dono que muitas vezes não dormiu.\n\nRespeita quem gera emprego. 🇧🇷",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “No Brasil, quem empreende muitas vezes é tratado como vilão. Paga imposto alto, gera emprego, assume o risco sozinho, e ainda tem que ouvir que só pensa em dinheiro. Eu não peço aplauso. Mas eu sei o peso de cada carteira assinada lá na empresa. Por trás de cada salário pago em dia, tem um dono que muitas vezes não dormiu. Respeita quem gera emprego.”. Vídeo de posicionamento (arquétipo Fora da Lei). Validar o tom com o Wilker.",
+  "obs": "Vídeo de posicionamento (arquétipo Fora da Lei). Validar o tom com o Wilker.",
   "hora": "18:30",
   "dia": "sexta, 29/01",
   "feed": "m/R31.jpg",
@@ -1515,13 +1726,14 @@
   "titulo": "Dono que some perde o cheiro da operação",
   "midia": [
    {
-    "t": "i",
-    "src": "m/R32.jpg"
+    "t": "v",
+    "src": "m/R32.mp4",
+    "poster": "m/R32.jpg"
    }
   ],
   "copy": "Mais de 20 anos de Eletropeças e eu ainda vou pro chão da loja todo dia.\n\nNão é desconfiança do time. É que dono que some perde o cheiro da operação: para de ouvir cliente, para de ver gargalo e começa a decidir só pela planilha.\n\nDelegar não é abandonar. É estar perto pra enxergar e longe pra deixar o time crescer.",
   "hashtags": "#empreendedorismo #gestaoempresarial #empresario #donodenegocio #uberaba",
-  "obs": "Vídeo em produção: a narração com a voz do Wilker será gerada assim que os créditos do ElevenLabs forem renovados. Roteiro: “Tem mais de vinte anos que a Eletropeças existe, e eu ainda vou pro chão da loja todo dia. Não é porque eu não confio no time. É porque dono que some perde o cheiro da operação. Para de ouvir o cliente, para de ver o gargalo e começa a decidir só pela planilha. Delegar não é abandonar. É estar perto o suficiente pra enxergar, e longe o suficiente pra deixar o time crescer.”.",
+  "obs": "",
   "hora": "18:30",
   "dia": "domingo, 31/01",
   "feed": "m/R32.jpg",
